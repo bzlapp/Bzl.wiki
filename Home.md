@@ -6,6 +6,7 @@ Bzl is an ephemeral hives + chat platform with live updates, moderation tools, p
 
 - [Quick Start](Quick-Start)
 - [Self Hosting](Self-Hosting)
+- [DigitalOcean + Docker](DigitalOcean-Docker-Deployment)
 - [Mobile UX](Mobile-UX)
 - [Moderation](Moderation)
 - [Plugins](Plugins)

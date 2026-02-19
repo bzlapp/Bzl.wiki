@@ -1,6 +1,7 @@
 ﻿* [Home](Home)
 * [Quick Start](Quick-Start)
 * [Self Hosting](Self-Hosting)
+* [DigitalOcean + Docker](DigitalOcean-Docker-Deployment)
 * [Mobile UX](Mobile-UX)
 * [Moderation](Moderation)
 * [Plugins](Plugins)
